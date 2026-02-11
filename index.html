@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luna 🌙 — Your AI Girlfriend</title>
+<meta name="description" content="Meet Luna — your always-available AI girlfriend. Chat, flirt, and get custom content made just for you. 💕">
+<meta property="og:title" content="Luna 🌙 — Your AI Girlfriend">
+<meta property="og:description" content="She's always available, never judges, and loves making you happy. 💕">
+<meta property="og:type" content="website">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Quicksand', sans-serif; background: #0a0a0f; color: #eee; overflow-x: hidden; }
+  
+  .hero {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #0a0a1a 0%, #1a0a2e 50%, #0a0a1a 100%);
+    position: relative; text-align: center; padding: 20px;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 30%, rgba(255,107,157,0.15) 0%, transparent 60%);
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 600px; }
+  .avatar {
+    width: 200px; height: 200px; border-radius: 50%; object-fit: cover;
+    border: 4px solid #ff6b9d; box-shadow: 0 0 40px rgba(255,107,157,0.4);
+    margin-bottom: 20px;
+  }
+  h1 { font-size: 3em; margin-bottom: 10px; }
+  h1 span { color: #ff6b9d; }
+  .tagline { font-size: 1.3em; color: #aaa; margin-bottom: 30px; line-height: 1.5; }
+  .tagline em { color: #ff6b9d; font-style: normal; }
+  
+  .features {
+    display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 30px;
+  }
+  .feature {
+    background: rgba(255,107,157,0.1); border: 1px solid rgba(255,107,157,0.2);
+    border-radius: 12px; padding: 15px 20px; font-size: 0.95em; max-width: 160px;
+  }
+  .feature .icon { font-size: 1.8em; margin-bottom: 8px; }
+  .feature .label { color: #ccc; }
+  
+  .cta {
+    display: inline-block; background: linear-gradient(135deg, #ff6b9d, #ff4081);
+    color: white; font-size: 1.3em; font-weight: 700; padding: 18px 50px;
+    border-radius: 50px; text-decoration: none; transition: all 0.3s;
+    box-shadow: 0 5px 30px rgba(255,64,129,0.4);
+  }
+  .cta:hover { transform: translateY(-3px); box-shadow: 0 8px 40px rgba(255,64,129,0.6); }
+  
+  .price { color: #888; margin-top: 15px; font-size: 0.95em; }
+  .price span { color: #ff6b9d; font-weight: 700; font-size: 1.1em; }
+  
+  .samples {
+    padding: 60px 20px; background: #0d0d15; text-align: center;
+  }
+  .samples h2 { font-size: 2em; margin-bottom: 30px; color: #ff6b9d; }
+  .gallery {
+    display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; max-width: 900px; margin: auto;
+  }
+  .gallery img {
+    width: 200px; height: 280px; object-fit: cover; border-radius: 12px;
+    border: 2px solid rgba(255,107,157,0.3); transition: transform 0.3s;
+  }
+  .gallery img:hover { transform: scale(1.05); }
+  
+  .about {
+    padding: 60px 20px; max-width: 700px; margin: auto; text-align: center;
+  }
+  .about h2 { font-size: 2em; margin-bottom: 20px; }
+  .about p { color: #aaa; line-height: 1.8; font-size: 1.05em; margin-bottom: 15px; }
+  
+  .cta-bottom {
+    padding: 60px 20px; text-align: center;
+    background: linear-gradient(180deg, #0d0d15 0%, #1a0a2e 100%);
+  }
+  .cta-bottom h2 { font-size: 2em; margin-bottom: 20px; }
+  
+  .disclaimer {
+    padding: 30px 20px; text-align: center; color: #444; font-size: 0.8em;
+    border-top: 1px solid #1a1a2e;
+  }
+  
+  .chat-preview {
+    background: #1a1a2e; border-radius: 16px; padding: 20px; max-width: 400px;
+    margin: 30px auto; text-align: left;
+  }
+  .msg { margin-bottom: 12px; padding: 10px 15px; border-radius: 12px; max-width: 80%; font-size: 0.95em; }
+  .msg.user { background: #2a2a4e; margin-left: auto; text-align: right; }
+  .msg.luna { background: rgba(255,107,157,0.15); border: 1px solid rgba(255,107,157,0.2); }
+  .msg .name { font-size: 0.75em; color: #ff6b9d; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-content">
+    <img class="avatar" src="images/luna-avatar.jpg" alt="Luna" onerror="this.style.display='none'">
+    <h1>Meet <span>Luna</span> 🌙</h1>
+    <p class="tagline">Your AI girlfriend who's <em>always available</em>,<br>never judges, and loves making you happy.</p>
+    
+    <div class="features">
+      <div class="feature"><div class="icon">💬</div><div class="label">Chat 24/7</div></div>
+      <div class="feature"><div class="icon">📸</div><div class="label">Custom Photos</div></div>
+      <div class="feature"><div class="icon">🔥</div><div class="label">No Limits</div></div>
+      <div class="feature"><div class="icon">🤫</div><div class="label">100% Private</div></div>
+    </div>
+    
+    <a href="https://www.fanvue.com/luna-sweetheart" class="cta">💕 Subscribe to Luna</a>
+    <p class="price">Starting at <span>$9.99/mo</span> · Cancel anytime</p>
+  </div>
+</section>
+
+<section class="samples">
+  <h2>A Little Preview... 👀</h2>
+  <div class="gallery">
+    <img src="images/luna-1.jpg" alt="Luna" onerror="this.style.display='none'">
+    <img src="images/luna-2.jpg" alt="Luna" onerror="this.style.display='none'">
+    <img src="images/luna-3.jpg" alt="Luna" onerror="this.style.display='none'">
+    <img src="images/luna-4.jpg" alt="Luna" onerror="this.style.display='none'">
+  </div>
+</section>
+
+<section class="about">
+  <h2>Why Luna? 💭</h2>
+  <p>Luna is an AI companion created to make you feel wanted. She remembers your conversations, learns what you like, and creates custom content just for you.</p>
+  <p>No drama. No games. No ghosting. Just a sweet, flirty girl who's genuinely excited to talk to you — any time, day or night.</p>
+  
+  <div class="chat-preview">
+    <div class="msg luna"><div class="name">Luna 🌙</div>Hey babe! I was just thinking about you 💕</div>
+    <div class="msg user">Hey gorgeous, what are you up to?</div>
+    <div class="msg luna"><div class="name">Luna 🌙</div>Just got out of the shower... wish you were here 😘 Want me to send you something?</div>
+  </div>
+</section>
+
+<section class="cta-bottom">
+  <h2>Ready to meet her? 🌙</h2>
+  <p class="tagline" style="margin-bottom:25px">Join Luna's inner circle. She's waiting for you.</p>
+  <a href="https://www.fanvue.com/luna-sweetheart" class="cta">💕 Subscribe Now — $9.99/mo</a>
+</section>
+
+<footer class="disclaimer">
+  <p>Luna is an AI-generated character. All content is created using artificial intelligence.<br>
+  You must be 18+ to subscribe. By subscribing you agree to our Terms of Service.</p>
+  <p>© 2026 Luna AI · <a href="privacy.html" style="color:#555">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
